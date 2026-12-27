@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gift Box</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">
+    <span>هدايا مختلفة بتصميم خاص يناسبك</span>
+    <a href="#shop">تصفحي المنتجات ←</a>
+  </div>
+
+  <header class="header">
+    <nav class="nav container">
+      <a class="brand" href="#">
+        <span class="brand-mark">G</span>
+        <span>Gift Box</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="#home">الرئيسية</a>
+        <a href="#shop">المنتجات</a>
+        <a href="#about">عن Gift Box</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="البحث">⌕</button>
+        <button class="icon-btn cart-btn" id="orderButton" aria-label="الطلب">طلب <span class="cart-count" id="cartCount">0</span></button>
+        <button class="menu-btn" id="menuBtn" aria-label="القائمة">☰</button>
+        <button class="icon-btn" id="themeToggle" aria-label="تبديل الوضع">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2m16 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><b>Gift Box</b> هدية بتفصيلتك</span>
+        <h1>خلي هديتك<br><em>مختلفة عن أي حد.</em></h1>
+        <p>هدايا مطبوعة ومخصصة بشعارات وصور ورسائل تناسب مناسبتك وشخصك.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#shop">شوفي المنتجات <span>←</span></a>
+          <a class="text-btn" href="#about">اعرفي عنّا <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="blob"></div>
+        <div class="hero-card main-card">
+          <img src="assets/3431f028-4606-4854-bd76-4d931ddc2002.jfif" alt="مج مطبوع بتصميم Gift Box" />
+          <span class="course-tag">تصميم خاص</span>
+        </div>
+        <div class="float-card lesson-card">
+          <span class="play">H</span>
+          <div><small>Gift Box</small><strong>هدايا مخصصة</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="section-kicker">منتجاتنا</span><h2>اختاري هديتك المناسبة</h2></div>
+        </div>
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-name="مج سحري"><div class="product-image"><img src="assets/3431f028-4606-4854-bd76-4d931ddc2002.jfif" alt="مج مطبوع بتصميم خاص" /><button class="cart-symbol" aria-label="أضيفي للسلة">🛒</button></div><div class="product-info"><p>مجات مطبوعة</p><h3>مج مطبوع بتصميم خاص</h3><div><strong>السعر بالتواصل</strong><button class="add-cart">أضيفي للسلة</button></div></div></article>
+          <article class="product-card" data-name="سلسلة بصورة"><div class="product-image"><img src="assets/d7426557-0cc3-4ccf-b0a1-3a029bb3c86c.jfif" alt="لوحة تذكارية بإطار من Gift Box" /><button class="cart-symbol" aria-label="أضيفي للسلة">🛒</button></div><div class="product-info"><p>هدايا تذكارية</p><h3>لوحة تذكارية بإطار</h3><div><strong>السعر بالتواصل</strong><button class="add-cart">أضيفي للسلة</button></div></div></article>
+          <article class="product-card" data-name="سلسلة صورة"><div class="product-image"><img src="assets/edff483b-1cf1-4462-850d-85a688471e85.jfif" alt="سلسلة بإطار صورة شخصية" /><button class="cart-symbol" aria-label="أضيفي للسلة">🛒</button></div><div class="product-info"><p>إكسسوارات صور</p><h3>سلسلة بصورة شخصية</h3><div><strong>السعر بالتواصل</strong><button class="add-cart">أضيفي للسلة</button></div></div></article>
+          <article class="product-card" data-name="لوحة LOVE"><div class="product-image"><img src="assets/83a5b22e-ce73-476c-bacb-37ee787caa42.jfif" alt="لوحة LOVE هدية ديكور" /><button class="cart-symbol" aria-label="أضيفي للسلة">🛒</button></div><div class="product-info"><p>ديكور وهدايا</p><h3>لوحة LOVE هدية ديكور</h3><div><strong>السعر بالتواصل</strong><button class="add-cart">أضيفي للسلة</button></div></div></article>
+          <article class="product-card" data-name="زجاجة رياضية مطبوعة"><div class="product-image"><img src="assets/91a8e717-7c2e-4f0c-852c-01a946eb3abc.jfif" alt="زجاجة رياضية مطبوعة بصورة" /><button class="cart-symbol" aria-label="أضيفي للسلة">🛒</button></div><div class="product-info"><p>إكسسوارات يومية</p><h3>زجاجة رياضية مطبوعة</h3><div><strong>السعر بالتواصل</strong><button class="add-cart">أضيفي للسلة</button></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter container" id="about">
+      <div><span class="section-kicker">Gift Box</span><h2>خلي دايمًا هديتك مختلفة.</h2><p>هدايا متنوعة بتصميم خاص، حسب ذوقك ومناسبتك.</p></div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand" href="#"><span class="brand-mark">G</span><span>Gift Box</span></a><p>هدايا مختلفة ولحظات تستاهل.</p><span>© 2026 Gift Box</span></div></footer>
+  <div class="toast" id="toast">تمت الإضافة إلى السلة</div>
+  <div class="cart-modal" id="cartModal" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-label="سلة الطلب">
+      <div class="cart-panel-head"><h2>طلبك</h2><button id="closeCart" aria-label="إغلاق">×</button></div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <button id="cancelCart" class="cancel-order">إلغاء</button>
+        <button id="sendWhatsApp" class="send-whatsapp">انتقل إلى واتساب</button>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
